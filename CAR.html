@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026臺灣廢車循環經濟交流訪日團 - 事前準備</title>
+    <style>
+        /* 網頁視覺與排版樣式設定 */
+        :root {
+            --primary: #1F4E79;    /* 主視覺藍色 */
+            --secondary: #E8F1F9;  /* 背景淺藍色 */
+            --accent: #D9534F;     /* 警告紅色 */
+            --text-main: #333333;
+            --text-light: #666666;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background-color: #F4F7F6;
+            color: var(--text-main);
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: var(--primary);
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+            border-radius: 0 0 15px 15px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        header h1 { margin: 0; font-size: 1.5rem; line-height: 1.4; }
+        header p { margin: 10px 0 0 0; font-size: 1.1rem; opacity: 0.9; }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            margin-top: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+        .card-danger {
+            border-left: 6px solid var(--accent);
+        }
+        h2 {
+            color: var(--primary);
+            border-bottom: 2px solid var(--secondary);
+            padding-bottom: 10px;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+        }
+        h3 { color: #2C7BB6; font-size: 1.1rem; margin-top: 20px; }
+        ul { padding-left: 20px; }
+        li { margin-bottom: 8px; }
+        .highlight { color: var(--accent); font-weight: bold; }
+        
+        /* 互動式行李檢核表樣式 */
+        .progress-container {
+            background: #E0E0E0;
+            border-radius: 10px;
+            height: 12px;
+            width: 100%;
+            margin: 15px 0;
+            overflow: hidden;
+        }
+        .progress-bar {
+            height: 100%;
+            background: #4CAF50;
+            width: 0%;
+            transition: width 0.4s ease;
+        }
+        .progress-text {
+            text-align: right;
+            font-size: 0.9rem;
+            color: var(--text-light);
+            margin-bottom: 15px;
+        }
+        
+        .checklist { display: flex; flex-direction: column; gap: 10px; }
+        .checklist label {
+            display: flex;
+            align-items: flex-start;
+            padding: 12px 15px;
+            background: #F9F9F9;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+            border: 1px solid #EEEEEE;
+        }
+        .checklist label:hover { background: var(--secondary); }
+        .checklist input[type="checkbox"] {
+            margin-top: 4px;
+            margin-right: 15px;
+            transform: scale(1.3);
+            cursor: pointer;
+        }
+        .checklist label.checked {
+            background: #E8E8E8;
+            color: #999;
+            text-decoration: line-through;
+        }
+        .btn-reset {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background: #f1f1f1;
+            color: #555;
+            border: none;
+            border-radius: 8px;
+            font-size: 1rem;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+        .btn-reset:hover { background: #e2e2e2; }
+
+        /* 表格樣式優化 */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+        th, td {
+            padding: 12px;
+            border: 1px solid #ddd;
+            text-align: left;
+            vertical-align: top;
+        }
+        th { background: var(--secondary); color: var(--primary); width: 50%; }
+
+        @media (max-width: 600px) {
+            .container { padding: 10px; }
+            .card { padding: 15px; }
+            header h1 { font-size: 1.3rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- 標題區域：可在此修改團名與日期 -->
+        <h1>2026臺灣廢車循環經濟交流訪日團</h1>
+        <p>🇯🇵 東京出差事前準備 (6/28 - 7/2)</p>
+    </header>
+
+    <div class="container">
+        
+        <!-- Part 1: 注意事項 -->
+        <div class="card">
+            <h2>📌 Part 1：東京出差注意事項</h2>
+            
+            <h3>🌤 天氣與穿著建議（梅雨季與防暑）</h3>
+            <ul>
+                <li><strong>高溫悶熱多雨：</strong> 氣溫約 22°C ~ 30°C，濕度高體感悶熱。正逢梅雨季，易有連續降雨或陣雨。</li>
+                <li><strong>商務穿著：</strong> 日本夏季推行 Cool Biz（清涼商務）。除非長官特別要求，拜訪可穿著「短袖襯衫搭配西裝褲」，不強制打領帶或全套西裝外套。建議選吸濕排汗材質。</li>
+                <li><strong>冷氣房防禦：</strong> 電車與會議室冷氣強，建議隨身攜帶薄外套或西裝外套防寒。</li>
+            </ul>
+
+            <h3>🤝 國情與商務禮儀</h3>
+            <ul>
+                <li><strong>名片禮儀：</strong> 交換名片極為重要，請確保名片充足。多人拜訪時，由「我方最上位者」向「對方最上位者」開始依序交換。需雙手奉上與接取，文字面向對方；開會時應整齊排放在桌上，勿立刻收進口袋。</li>
+                <li><strong>公共場所規範：</strong> 東京街頭實施「路上吸菸禁止條例」，吸菸請至指定的室內或路邊吸菸室，違者會遭罰款。</li>
+            </ul>
+        </div>
+
+        <!-- Part 2: 互動式行李清單 -->
+        <div class="card">
+            <h2>📌 Part 2：行李確認清單</h2>
+            <p style="color: #666; font-size: 0.9rem;">點擊項目即可打勾，關閉網頁進度仍會為您保留。</p>
+            
+            <!-- 進度條 -->
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <div class="progress-text" id="progress-text">準備進度：0 / 0</div>
+
+            <!-- 清單區塊：後續如需增減物品，直接複製或刪除 <label> 區塊即可 -->
+            <div class="checklist" id="checklist">
+                
+                <h3>🗂 核心證件與商務必備</h3>
+                <label><input type="checkbox"><span>護照正本</span></label>
+                <label><input type="checkbox"><span>公司名片 / 名片盒 (建議多帶)</span></label>
+                <label><input type="checkbox"><span>原子筆 / 記事本</span></label>
+                <label><input type="checkbox"><span>日圓現金與信用卡</span></label>
+
+                <h3>💻 3C 電子設備</h3>
+                <label><input type="checkbox"><span>手機 / 筆記型電腦 / 充電器</span></label>
+                <label><input type="checkbox"><span class="highlight">行動電源 (⚠️必須隨身登機，不可托運！)</span></label>
+                <label><input type="checkbox"><span>日本上網卡 (SIM卡) / Wi-Fi機 (旅行社附贈1G/日，不足請自備)</span></label>
+
+                <h3>👔 衣物與個人形象</h3>
+                <label><input type="checkbox"><span>商務正裝 / 襯衫 (3-4套)</span></label>
+                <label><input type="checkbox"><span>內著衣物 / 襪子 (建議多備2雙防雨淋濕)</span></label>
+                <label><input type="checkbox"><span>正式商務皮鞋</span></label>
+                <label><input type="checkbox"><span>舒適步行鞋 (自由時間可穿)</span></label>
+                <label><input type="checkbox"><span>防風薄外套 / 西裝外套 (應對強烈冷氣/日夜溫差)</span></label>
+                <label><input type="checkbox"><span>手帕 / 小毛巾 (擦汗或擦手)</span></label>
+                <label><input type="checkbox"><span>個人盥洗用品 & 口罩</span></label>
+
+                <h3>☔ 梅雨季與個人防護用品</h3>
+                <label><input type="checkbox"><span>防曬用品 / 太陽眼鏡</span></label>
+                <label><input type="checkbox"><span>晴雨兩用折疊傘 (建議放隨身包)</span></label>
+                <label><input type="checkbox"><span>個人常備藥品</span></label>
+                <label><input type="checkbox"><span>手提行李袋 (備用擴充)</span></label>
+                <label><input type="checkbox"><span>收納袋 / 備用塑膠袋 (隔離濕/髒衣物)</span></label>
+                <label><input type="checkbox"><span>隨身面紙 / 濕紙巾</span></label>
+
+            </div>
+            
+            <button class="btn-reset" id="reset-btn">🔄 清除勾選進度</button>
+        </div>
+
+        <!-- Part 3: 飛機行李分類 -->
+        <div class="card">
+            <h2>📌 Part 3：飛機行李分類指南</h2>
+            <table>
+                <tr>
+                    <th>👜 必須「隨身攜帶」登機</th>
+                    <th>🧳 必須放進「託運行李」</th>
+                </tr>
+                <tr>
+                    <td>
+                        <ul>
+                            <li><strong>各類鋰電池：</strong>行動電源、相機電池、手機備用電池、手持電風扇等。</li>
+                            <li><strong>打火機：</strong>每人限帶 1 個。</li>
+                            <li><strong>液體限制：</strong>單瓶不超過 100ml，且需全部裝入一個容量不超過 1公升 (約20x20公分) 的透明夾鏈袋中，每人限帶一袋。</li>
+                        </ul>
+                    </td>
+                    <td>
+                        <ul>
+                            <li><strong>超過 100ml 的液體與膠狀物：</strong>特別注意，果凍、布丁、味噌、大瓶保養品(乳液等)，法規上一律視為液體，必須託運。</li>
+                            <li><strong>刀具與尖銳物：</strong>美工刀、剪刀、指甲剪、瑞士刀等。</li>
+                        </ul>
+                    </td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- Part 4: 免稅額度 -->
+        <div class="card">
+            <h2>📌 Part 4：採購伴手禮「入境台灣」規範</h2>
+            <ul>
+                <li><strong>🛍 一般免稅額度：</strong> 每人新臺幣 35,000 元。超出未申報者將依法沒入或課稅。</li>
+                <li><strong>🍾 菸酒類 (須年滿18歲)：</strong> 酒類總量 1.5 公升。捲菸 1 條 (200支) 或雪茄 25 支。</li>
+                <li><strong>💊 藥妝與保健食品 (Wakamoto、合利他命等錠狀/膠囊)：</strong> 單一品項最多 12 瓶(盒)。所有錠狀/膠囊總計不超過 36 瓶(盒)。<br><span class="highlight">⚠️ 重要提醒：帶回台灣的保健食品與成藥僅限自用，嚴禁於網路轉售，以免違反藥事法。</span></li>
+            </ul>
+        </div>
+
+        <!-- Part 5: 禁帶物品 -->
+        <div class="card card-danger">
+            <h2 style="color: var(--accent); border-bottom: 2px solid #ffe6e6;">🚨 Part 5：絕不能帶回台灣！</h2>
+            <ul>
+                <li><span class="highlight">❌ 任何肉類製品：</span> 無論是真空包裝、乾燥肉乾、肉鬆、含肉塊的調理包/泡麵、肉鬆仙貝，通通不能帶。初犯直接開罰新臺幣 20 萬元。</li>
+                <li><span class="highlight">❌ 新鮮蔬果與植物：</span> 麝香葡萄、草莓、蘋果等一律禁止 (完全乾燥的果乾或研磨咖啡粉除外)。</li>
+                <li><span class="highlight">❌ 電子煙與加熱菸：</span> 均屬違禁品。帶進台灣會被處以 3 萬至 50 萬元高額罰鍰。</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <script>
+        // 互動式行李清單的 JavaScript 邏輯 (不需修改此區塊)
+        document.addEventListener('DOMContentLoaded', () => {
+            const checkboxes = document.querySelectorAll('.checklist input[type="checkbox"]');
+            const progressBar = document.getElementById('progress-bar');
+            const progressText = document.getElementById('progress-text');
+            const resetBtn = document.getElementById('reset-btn');
+
+            // 從瀏覽器記憶載入進度
+            const savedData = JSON.parse(localStorage.getItem('japanTrip_2026')) || {};
+
+            const updateProgress = () => {
+                let checkedCount = 0;
+                checkboxes.forEach(cb => {
+                    if (cb.checked) {
+                        checkedCount++;
+                        cb.parentElement.classList.add('checked');
+                    } else {
+                        cb.parentElement.classList.remove('checked');
+                    }
+                });
+                const percent = Math.round((checkedCount / checkboxes.length) * 100) || 0;
+                progressBar.style.width = percent + '%';
+                progressText.innerText = `準備進度：${checkedCount} / ${checkboxes.length} (${percent}%)`;
+            };
+
+            checkboxes.forEach((cb, index) => {
+                const id = 'item_' + index;
+                if (savedData[id]) cb.checked = true;
+
+                cb.addEventListener('change', (e) => {
+                    savedData[id] = e.target.checked;
+                    localStorage.setItem('japanTrip_2026', JSON.stringify(savedData));
+                    updateProgress();
+                });
+            });
+
+            resetBtn.addEventListener('click', () => {
+                if(confirm('確定要清除所有的勾選進度嗎？')) {
+                    localStorage.removeItem('japanTrip_2026');
+                    checkboxes.forEach(cb => cb.checked = false);
+                    updateProgress();
+                }
+            });
+
+            updateProgress();
+        });
+    </script>
+</body>
+</html>
