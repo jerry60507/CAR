@@ -143,7 +143,7 @@
 <body>
 
     <header>
-        <!-- 標題區域：可在此修改團名與日期 -->
+        <!-- 標題區域 -->
         <h1>2026臺灣廢車循環經濟交流訪日團</h1>
         <p>🇯🇵 東京出差事前準備 (6/28 - 7/2)</p>
     </header>
@@ -154,6 +154,14 @@
         <div class="card">
             <h2>📌 Part 1：東京出差注意事項</h2>
             
+            <!-- 新增的集合與重要提醒區塊 -->
+            <h3>⏰ 集合資訊與出發提醒</h3>
+            <ul>
+                <li><strong>集合時間與地點：</strong> <span class="highlight">6/28 上午 8:10</span> 於 <strong>桃園機場 第一航廈 星宇航空 5號團體櫃台</strong> 集合。</li>
+                <li><span class="highlight">⚠️ 護照攜帶確認：</span> 出門前請務必再三檢查是否已攜帶「護照正本」。</li>
+                <li><span class="highlight">☔ 颱風與雨具提醒：</span> 近期有颱風經過日本，預期將有較多雨勢，請務必隨身攜帶雨傘或輕便雨衣。</li>
+            </ul>
+
             <h3>🌤 天氣與穿著建議（梅雨季與防暑）</h3>
             <ul>
                 <li><strong>高溫悶熱多雨：</strong> 氣溫約 22°C ~ 30°C，濕度高體感悶熱。正逢梅雨季，易有連續降雨或陣雨。</li>
@@ -173,15 +181,12 @@
             <h2>📌 Part 2：行李確認清單</h2>
             <p style="color: #666; font-size: 0.9rem;">點擊項目即可打勾，關閉網頁進度仍會為您保留。</p>
             
-            <!-- 進度條 -->
             <div class="progress-container">
                 <div class="progress-bar" id="progress-bar"></div>
             </div>
             <div class="progress-text" id="progress-text">準備進度：0 / 0</div>
 
-            <!-- 清單區塊：後續如需增減物品，直接複製或刪除 <label> 區塊即可 -->
             <div class="checklist" id="checklist">
-                
                 <h3>🗂 核心證件與商務必備</h3>
                 <label><input type="checkbox"><span>護照正本</span></label>
                 <label><input type="checkbox"><span>公司名片 / 名片盒 (建議多帶)</span></label>
@@ -204,12 +209,11 @@
 
                 <h3>☔ 梅雨季與個人防護用品</h3>
                 <label><input type="checkbox"><span>防曬用品 / 太陽眼鏡</span></label>
-                <label><input type="checkbox"><span>晴雨兩用折疊傘 (建議放隨身包)</span></label>
+                <label><input type="checkbox"><span class="highlight">晴雨兩用折疊傘 / 雨衣 (颱風期間務必隨身攜帶)</span></label>
                 <label><input type="checkbox"><span>個人常備藥品</span></label>
                 <label><input type="checkbox"><span>手提行李袋 (備用擴充)</span></label>
                 <label><input type="checkbox"><span>收納袋 / 備用塑膠袋 (隔離濕/髒衣物)</span></label>
                 <label><input type="checkbox"><span>隨身面紙 / 濕紙巾</span></label>
-
             </div>
             
             <button class="btn-reset" id="reset-btn">🔄 清除勾選進度</button>
